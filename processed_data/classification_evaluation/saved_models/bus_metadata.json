@@ -1,0 +1,23 @@
+{
+    "dataset": "bus",
+    "model": "Native XGBoost",
+    "target": "mean_scheduled_trips_per_active_service_day",
+    "features": [
+        "mean_trip_duration_minutes",
+        "median_trip_duration_minutes",
+        "distinct_stops_served",
+        "mean_departure_hour",
+        "mean_trip_straight_line_distance_km",
+        "median_trip_straight_line_distance_km"
+    ],
+    "q33": 14.0,
+    "q67": 38.0,
+    "classes": {
+        "0": "Low",
+        "1": "Medium",
+        "2": "High"
+    },
+    "training_routes": 1922,
+    "feature_count": 6,
+    "num_classes": 3
+}

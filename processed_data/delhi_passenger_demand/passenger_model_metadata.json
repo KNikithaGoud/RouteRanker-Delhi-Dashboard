@@ -1,0 +1,47 @@
+{
+    "project": "RouteRanker",
+    "dataset": "Delhi DTC and DIMTS ticket observations",
+    "target": "recorded_passengers",
+    "target_interpretation": "Recorded passengers from ticketing transactions; not necessarily a complete count of all boardings.",
+    "training_start": "2026-10-01",
+    "training_end": "2026-10-24",
+    "testing_start": "2026-10-25",
+    "testing_end": "2026-10-31",
+    "training_rows": 149726,
+    "testing_rows": 45064,
+    "training_route_count": 961,
+    "testing_route_count": 927,
+    "unseen_test_route_observation_count": 9,
+    "unseen_test_route_count": 8,
+    "features": [
+        "gtfs_route_id",
+        "agency_name",
+        "hour",
+        "day_of_week",
+        "scheduled_stop_events",
+        "scheduled_stop_activity_index",
+        "scheduled_trip_starts",
+        "schedule_record_available",
+        "is_weekend"
+    ],
+    "excluded_predictors": [
+        "ticket_records",
+        "recorded_passengers",
+        "contributing_service_day_offsets",
+        "service_date"
+    ],
+    "missing_ticket_observations_treated_as_zero": false,
+    "schedule_unavailable_rows_retained": true,
+    "calendar_baseline": {
+        "grouping": [
+            "gtfs_route_id",
+            "hour",
+            "is_weekend"
+        ],
+        "minimum_training_observations": 3,
+        "fallback": "route_hour_historical_baseline",
+        "calendar_specific_test_predictions": 40681,
+        "fallback_test_predictions": 4383
+    },
+    "random_seed": 42
+}

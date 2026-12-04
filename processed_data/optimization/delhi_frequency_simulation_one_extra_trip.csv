@@ -1,0 +1,201 @@
+route_id,baseline_departures,baseline_max_gap_min,simulated_departures,simulated_max_gap_min,status
+10041,2,510.0,3,255.0,Illustrative one-trip addition
+10155,6,355.0,7,177.5,Illustrative one-trip addition
+10161,2,510.0,3,255.0,Illustrative one-trip addition
+10249,10,710.0,11,355.0,Illustrative one-trip addition
+10266,1,,1,,Cannot simulate: one departure
+10268,1,,1,,Cannot simulate: one departure
+10269,1,,1,,Cannot simulate: one departure
+10276,3,195.0,4,158.0,Illustrative one-trip addition
+10277,3,195.0,4,158.0,Illustrative one-trip addition
+10308,1,,1,,Cannot simulate: one departure
+10358,8,330.0,9,165.0,Illustrative one-trip addition
+1036,8,350.0,9,175.0,Illustrative one-trip addition
+10360,9,330.0,10,165.0,Illustrative one-trip addition
+10363,8,330.0,9,165.0,Illustrative one-trip addition
+1039,4,390.0,5,195.0,Illustrative one-trip addition
+10493,5,230.0,6,230.0,Illustrative one-trip addition
+10558,6,342.0,7,171.0,Illustrative one-trip addition
+10624,5,36.0,6,36.0,Illustrative one-trip addition
+10642,6,200.0,7,175.0,Illustrative one-trip addition
+1086,2,560.0,3,280.0,Illustrative one-trip addition
+1174,8,56.0,9,52.0,Illustrative one-trip addition
+1313,4,501.0,5,250.5,Illustrative one-trip addition
+1314,3,48.0,4,48.0,Illustrative one-trip addition
+1326,4,390.0,5,195.0,Illustrative one-trip addition
+1349,9,72.0,10,48.0,Illustrative one-trip addition
+1356,8,350.0,9,175.0,Illustrative one-trip addition
+1370,4,390.0,5,195.0,Illustrative one-trip addition
+1459,8,288.0,9,144.0,Illustrative one-trip addition
+1572,5,68.0,6,68.0,Illustrative one-trip addition
+1646,8,315.0,9,157.5,Illustrative one-trip addition
+172,10,270.0,11,135.0,Illustrative one-trip addition
+1739,1,,1,,Cannot simulate: one departure
+1752,9,35.0,10,35.0,Illustrative one-trip addition
+1841,9,16.0,10,16.0,Illustrative one-trip addition
+1872,9,40.0,10,35.0,Illustrative one-trip addition
+1877,4,255.0,5,213.0,Illustrative one-trip addition
+1946,1,,1,,Cannot simulate: one departure
+2016,8,137.0,9,137.0,Illustrative one-trip addition
+202,10,270.0,11,135.0,Illustrative one-trip addition
+2054,6,200.0,7,175.0,Illustrative one-trip addition
+2066,4,136.0,5,68.0,Illustrative one-trip addition
+2101,1,,1,,Cannot simulate: one departure
+234,10,250.0,11,125.0,Illustrative one-trip addition
+243,10,160.0,11,116.0,Illustrative one-trip addition
+25,8,170.0,9,165.0,Illustrative one-trip addition
+382,5,495.0,6,247.5,Illustrative one-trip addition
+478,8,56.0,9,56.0,Illustrative one-trip addition
+5008,4,465.0,5,232.5,Illustrative one-trip addition
+5009,4,465.0,5,232.5,Illustrative one-trip addition
+5014,7,370.0,8,185.0,Illustrative one-trip addition
+5032,8,181.0,9,166.0,Illustrative one-trip addition
+5033,8,181.0,9,166.0,Illustrative one-trip addition
+5037,6,355.0,7,210.0,Illustrative one-trip addition
+5038,2,545.0,3,272.5,Illustrative one-trip addition
+5041,1,,1,,Cannot simulate: one departure
+5045,4,40.0,5,35.0,Illustrative one-trip addition
+505,3,425.0,4,212.5,Illustrative one-trip addition
+5050,8,230.0,9,230.0,Illustrative one-trip addition
+5052,4,240.0,5,230.0,Illustrative one-trip addition
+5053,9,285.0,10,153.0,Illustrative one-trip addition
+5054,10,180.0,11,163.0,Illustrative one-trip addition
+5067,3,480.0,4,240.0,Illustrative one-trip addition
+5074,4,330.0,5,230.0,Illustrative one-trip addition
+5078,2,220.0,3,110.0,Illustrative one-trip addition
+5086,2,845.0,3,422.5,Illustrative one-trip addition
+5088,10,165.0,11,165.0,Illustrative one-trip addition
+5101,8,280.0,9,140.0,Illustrative one-trip addition
+5141,4,240.0,5,230.0,Illustrative one-trip addition
+5155,10,370.0,11,185.0,Illustrative one-trip addition
+5182,4,60.0,5,30.0,Illustrative one-trip addition
+5190,1,,1,,Cannot simulate: one departure
+5218,7,440.0,8,220.0,Illustrative one-trip addition
+5233,1,,1,,Cannot simulate: one departure
+5235,5,250.0,6,240.0,Illustrative one-trip addition
+5238,8,260.0,9,130.0,Illustrative one-trip addition
+5256,3,20.0,4,10.0,Illustrative one-trip addition
+5268,4,507.0,5,253.5,Illustrative one-trip addition
+527,10,166.0,11,160.0,Illustrative one-trip addition
+5276,2,517.0,3,258.5,Illustrative one-trip addition
+5281,2,232.0,3,116.0,Illustrative one-trip addition
+5284,2,469.0,3,234.5,Illustrative one-trip addition
+5288,3,565.0,4,282.5,Illustrative one-trip addition
+5289,3,565.0,4,282.5,Illustrative one-trip addition
+5301,1,,1,,Cannot simulate: one departure
+5306,7,280.0,8,165.0,Illustrative one-trip addition
+5329,5,335.0,6,167.5,Illustrative one-trip addition
+5341,1,,1,,Cannot simulate: one departure
+5345,1,,1,,Cannot simulate: one departure
+5348,4,345.0,5,200.0,Illustrative one-trip addition
+5360,4,450.0,5,225.0,Illustrative one-trip addition
+5362,1,,1,,Cannot simulate: one departure
+5363,5,365.0,6,225.0,Illustrative one-trip addition
+5378,4,425.0,5,212.5,Illustrative one-trip addition
+5379,4,425.0,5,212.5,Illustrative one-trip addition
+5382,10,410.0,11,205.0,Illustrative one-trip addition
+5383,5,40.0,6,35.0,Illustrative one-trip addition
+5392,5,285.0,6,220.0,Illustrative one-trip addition
+5402,7,285.0,8,142.5,Illustrative one-trip addition
+5404,3,580.0,4,290.0,Illustrative one-trip addition
+5415,1,,1,,Cannot simulate: one departure
+5426,1,,1,,Cannot simulate: one departure
+5438,7,1075.0,8,537.5,Illustrative one-trip addition
+5439,7,1075.0,8,537.5,Illustrative one-trip addition
+5448,10,140.0,11,110.0,Illustrative one-trip addition
+5455,2,1215.0,3,607.5,Illustrative one-trip addition
+5456,2,1215.0,3,607.5,Illustrative one-trip addition
+5474,3,525.0,4,262.5,Illustrative one-trip addition
+5480,7,375.0,8,187.5,Illustrative one-trip addition
+5498,8,214.0,9,164.0,Illustrative one-trip addition
+5499,8,214.0,9,164.0,Illustrative one-trip addition
+5503,7,345.0,8,220.0,Illustrative one-trip addition
+5504,3,540.0,4,270.0,Illustrative one-trip addition
+5507,1,,1,,Cannot simulate: one departure
+5511,2,20.0,3,10.0,Illustrative one-trip addition
+5518,4,260.0,5,230.0,Illustrative one-trip addition
+5519,10,290.0,11,185.0,Illustrative one-trip addition
+5527,9,198.0,10,192.0,Illustrative one-trip addition
+5533,2,205.0,3,102.5,Illustrative one-trip addition
+5535,5,321.0,6,270.0,Illustrative one-trip addition
+5537,1,,1,,Cannot simulate: one departure
+5538,1,,1,,Cannot simulate: one departure
+5539,1,,1,,Cannot simulate: one departure
+5540,4,350.0,5,300.0,Illustrative one-trip addition
+5544,2,220.0,3,110.0,Illustrative one-trip addition
+5551,1,,1,,Cannot simulate: one departure
+5552,4,430.0,5,325.0,Illustrative one-trip addition
+5554,10,166.0,11,143.0,Illustrative one-trip addition
+5568,2,120.0,3,60.0,Illustrative one-trip addition
+5569,4,425.0,5,212.5,Illustrative one-trip addition
+5577,9,475.0,10,280.0,Illustrative one-trip addition
+5578,9,335.0,10,167.5,Illustrative one-trip addition
+5622,10,370.0,11,185.0,Illustrative one-trip addition
+5649,6,320.0,7,160.0,Illustrative one-trip addition
+5680,9,360.0,10,180.0,Illustrative one-trip addition
+5681,9,360.0,10,180.0,Illustrative one-trip addition
+5691,10,25.0,11,25.0,Illustrative one-trip addition
+5700,3,70.0,4,35.0,Illustrative one-trip addition
+5702,5,315.0,6,280.0,Illustrative one-trip addition
+5704,4,30.0,5,30.0,Illustrative one-trip addition
+5705,8,400.0,9,200.0,Illustrative one-trip addition
+5709,1,,1,,Cannot simulate: one departure
+571,1,,1,,Cannot simulate: one departure
+5723,3,275.0,4,137.5,Illustrative one-trip addition
+5743,2,505.0,3,252.5,Illustrative one-trip addition
+5745,1,,1,,Cannot simulate: one departure
+5747,5,162.0,6,81.0,Illustrative one-trip addition
+5748,5,162.0,6,81.0,Illustrative one-trip addition
+5751,2,485.0,3,242.5,Illustrative one-trip addition
+5755,3,50.0,4,30.0,Illustrative one-trip addition
+5756,3,50.0,4,30.0,Illustrative one-trip addition
+5764,3,270.0,4,230.0,Illustrative one-trip addition
+5773,7,280.0,8,165.0,Illustrative one-trip addition
+5796,5,290.0,6,205.0,Illustrative one-trip addition
+5803,10,1220.0,11,610.0,Illustrative one-trip addition
+5808,1,,1,,Cannot simulate: one departure
+5815,4,315.0,5,230.0,Illustrative one-trip addition
+5824,4,370.0,5,220.0,Illustrative one-trip addition
+5827,3,450.0,4,225.0,Illustrative one-trip addition
+5829,4,635.0,5,317.5,Illustrative one-trip addition
+5830,8,390.0,9,195.0,Illustrative one-trip addition
+5845,4,425.0,5,212.5,Illustrative one-trip addition
+5846,4,425.0,5,212.5,Illustrative one-trip addition
+5849,10,410.0,11,205.0,Illustrative one-trip addition
+5850,5,40.0,6,35.0,Illustrative one-trip addition
+5859,5,270.0,6,250.0,Illustrative one-trip addition
+5869,7,180.0,8,180.0,Illustrative one-trip addition
+5871,5,570.0,6,285.0,Illustrative one-trip addition
+5882,1,,1,,Cannot simulate: one departure
+5893,3,162.0,4,81.0,Illustrative one-trip addition
+5914,8,1070.0,9,535.0,Illustrative one-trip addition
+5915,2,220.0,3,110.0,Illustrative one-trip addition
+5916,2,220.0,3,110.0,Illustrative one-trip addition
+5926,2,175.0,3,87.5,Illustrative one-trip addition
+5928,2,170.0,3,85.0,Illustrative one-trip addition
+5929,2,170.0,3,85.0,Illustrative one-trip addition
+5936,9,255.0,10,127.5,Illustrative one-trip addition
+5938,9,255.0,10,127.5,Illustrative one-trip addition
+5939,9,255.0,10,127.5,Illustrative one-trip addition
+5940,9,255.0,10,127.5,Illustrative one-trip addition
+5941,9,255.0,10,127.5,Illustrative one-trip addition
+5942,10,255.0,11,127.5,Illustrative one-trip addition
+5943,9,255.0,10,127.5,Illustrative one-trip addition
+5945,9,255.0,10,127.5,Illustrative one-trip addition
+5948,5,430.0,6,215.0,Illustrative one-trip addition
+5949,5,430.0,6,215.0,Illustrative one-trip addition
+5959,2,234.0,3,117.0,Illustrative one-trip addition
+5961,4,240.0,5,220.0,Illustrative one-trip addition
+5976,2,234.0,3,117.0,Illustrative one-trip addition
+5978,6,187.0,7,170.0,Illustrative one-trip addition
+5988,4,275.0,5,205.0,Illustrative one-trip addition
+599,1,,1,,Cannot simulate: one departure
+5999,4,275.0,5,205.0,Illustrative one-trip addition
+625,1,,1,,Cannot simulate: one departure
+651,8,141.0,9,112.0,Illustrative one-trip addition
+858,1,,1,,Cannot simulate: one departure
+870,6,175.0,7,175.0,Illustrative one-trip addition
+892,1,,1,,Cannot simulate: one departure
+893,3,59.0,4,48.0,Illustrative one-trip addition
+962,8,315.0,9,157.5,Illustrative one-trip addition
+985,1,,1,,Cannot simulate: one departure
